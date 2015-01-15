@@ -5,6 +5,6 @@ WW3
 1. initial research
 
 
-###### **Tasks for next week:**
+###### **Tasks for the week:**
 1. interface matlab and  switch matrix
 2. create images of GUI examples 
