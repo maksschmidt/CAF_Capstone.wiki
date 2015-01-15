@@ -1,6 +1,6 @@
 WW3
 ========
-###### **Completed Tasks:**https://github.com/maksschmidt/CAF_Capstone/wiki/Brian--Weekly-Progress-Report/_edit#
+###### **Completed Tasks:**
 1. initial research
 
 
