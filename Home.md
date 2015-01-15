@@ -14,4 +14,8 @@ Links to stuff:
 
 Weekly Progress Reports
 =======
-
+- [Carlos - Weekly Progress Reports](https://github.com/maksschmidt/CAF_Capstone/wiki/Carlos--Weekly-Progress-Report)
+- [Brian - Weekly Progress Reports](https://github.com/maksschmidt/CAF_Capstone/wiki/Brian--Weekly-Progress-Report)
+- [Matt - Weekly Progress Reports](https://github.com/maksschmidt/CAF_Capstone/wiki/Matt--Weekly-Progress-Report)
+- [Stephen - Weekly Progress Reports](https://github.com/maksschmidt/CAF_Capstone/wiki/Stephen--Weekly-Progress-Report)
+- [Michael - Weekly Progress Reports](https://github.com/maksschmidt/CAF_Capstone/wiki/Michael--Weekly-Progress-Report)
