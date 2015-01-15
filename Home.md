@@ -7,4 +7,11 @@
 **Faculty Advisor**: Melinda Holtzman
 
 **Industry Sponsor**: Intel CPTD Division
+Links to stuff:
+=========
+
+- [Project Proposal]
+
+Weekly Progress Reports
+=======
 
