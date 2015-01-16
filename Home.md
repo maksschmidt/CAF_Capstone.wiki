@@ -15,6 +15,7 @@ Links to stuff:
 Schematics
 =========
 - [Blue Box](https://github.com/maksschmidt/CAF_Capstone/blob/master/Schematics/Blue_Box_Schematic.pdf)
+- [System Schematic](https://github.com/maksschmidt/CAF_Capstone/blob/master/Schematics_BlockDiagrams/Hardware_Schematic.jpg
 
 Weekly Progress Reports
 =======
